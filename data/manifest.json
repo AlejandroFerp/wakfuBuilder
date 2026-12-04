@@ -1,14 +1,14 @@
 {
-  "gameVersion": "1.94.3.64",
-  "generatedAt": "2026-11-26T15:14:03.597Z",
+  "gameVersion": "1.94.3.65",
+  "generatedAt": "2026-12-04T05:56:33.312Z",
   "source": {
     "name": "CDN oficial de Ankama",
     "configUrl": "https://wakfu.cdn.ankama.com/gamedata/config.json",
-    "versionRoot": "https://wakfu.cdn.ankama.com/gamedata/1.94.3.64/"
+    "versionRoot": "https://wakfu.cdn.ankama.com/gamedata/1.94.3.65/"
   },
   "counts": {
-    "officialItems": 8537,
-    "equipment": 7932,
+    "officialItems": 8522,
+    "equipment": 7917,
     "sublimations": 477,
     "craftableEquipment": 4181,
     "craftableSublimations": 79
@@ -19,7 +19,7 @@
     "acquisition": "Las recetas e ingredientes proceden del CDN oficial. Drops, cofres y croupiers siguen enlazando a MethodWakfu hasta disponer de una fuente estructurada verificable."
   },
   "hashes": {
-    "gameData": "7eea8713cdd66fa723ebf19970874af76341bcbd98923ec19530fc3743ac82a1",
-    "sublimations": "617d27b8149f50c4c90fbf8d78c34483907c59ffa1c1f859ebc7eaefee55b390"
+    "gameData": "a0e5551611c1fd8ce222d6e3ea982f6e2ac7bb905bd44be1681750e0df164081",
+    "sublimations": "08a6e9efd48979f78595b9f05d6dd1cde5e7563a7e2724dc724fd61436367c41"
   }
 }
